@@ -1,0 +1,92 @@
+import productKitchen from "@/assets/product-kitchen.jpg";
+import productTrays from "@/assets/product-trays.jpg";
+import productDecor from "@/assets/product-decor.jpg";
+import productOrganizers from "@/assets/product-organizers.jpg";
+import productUtility from "@/assets/product-utility.jpg";
+import productBar from "@/assets/product-bar.jpg";
+import productTraditional from "@/assets/product-traditional.jpg";
+import productPrinted from "@/assets/product-printed.jpg";
+
+export type Product = {
+  id: string;
+  name: string;
+  description: string;
+  material: string;
+  category: string;
+  image: string;
+};
+
+export const categories = [
+  "All",
+  "Kitchen Essentials",
+  "Serving & Trays",
+  "Home Decor",
+  "Organizers",
+  "Utility Products",
+  "Bar Accessories",
+  "Printed Series",
+  "Traditional Series",
+];
+
+export const products: Product[] = [
+  // Kitchen
+  { id: "k1", name: "Rectangular Wooden Chopper Board", description: "Expertly crafted natural wood chopper board with an ergonomic handle cut, designed to enhance functionality while adding elegance to your kitchen.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k2", name: "Oval Wooden Chopper Board", description: "A stylish oval wooden cutting board combining elegance and practicality, perfect for culinary enthusiasts and home chefs.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k3", name: "Wooden Rolling Pin & Board Set", description: "Premium Sheesham wood chakla belan set with smooth polished surface ensuring effortless rolling and traditional cooking convenience.", material: "Sheesham Wood", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k4", name: "Wooden Storage Jars", description: "Elegant wooden storage jars crafted from natural wood, ideal for storing kitchen essentials while adding rustic charm.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k5", name: "Wooden Cups & Tray Set", description: "Beautiful wooden tray and cup set crafted from sustainable wood, blending rustic aesthetics with modern elegance.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k6", name: "Blue Pottery Trivet", description: "Circular wooden trivet featuring handcrafted blue pottery tile inlay, protecting surfaces while adding artistic flair.", material: "Wood + Blue Pottery Tile", category: "Kitchen Essentials", image: productKitchen },
+
+  // Trays
+  { id: "t1", name: "Exquisite Wooden Tray Set", description: "Natural wooden tray set showcasing rich wood grains, combining timeless beauty with functional serving design.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
+  { id: "t2", name: "Blue Pottery Wooden Tray", description: "Elegant tray combining natural wood with handcrafted blue pottery tiles, creating a beautiful serving piece.", material: "Wood + Blue Pottery", category: "Serving & Trays", image: productTrays },
+  { id: "t3", name: "Dual Tone Wooden Tray", description: "Handcrafted tray made from Sheesham and Pine wood creating striking dual-tone contrast.", material: "Sheesham + Pine Wood", category: "Serving & Trays", image: productTrays },
+  { id: "t4", name: "Circular Wooden Tray", description: "Round serving tray made from mango wood with smooth finish and built-in handles for easy serving.", material: "Mango Wood", category: "Serving & Trays", image: productTrays },
+  { id: "t5", name: "Oval Wooden Tray / Platter", description: "Elegant oval wooden tray designed for serving or decorative display.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
+  { id: "t6", name: "Apple Tray / Platter", description: "Handcrafted apple-shaped wooden tray ideal for snacks, decor, or small item organization.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
+
+  // Decor
+  { id: "d1", name: "Wooden Candle Stand Set", description: "Handcrafted 3-piece carved wooden candle stands that add warmth and sophistication to any space.", material: "Solid Wood", category: "Home Decor", image: productDecor },
+  { id: "d2", name: "Wooden Incense & Dhoop Holder", description: "Elegant handcrafted wooden incense holder designed for safe and stylish aromatic experiences.", material: "Natural Wood", category: "Home Decor", image: productDecor },
+
+  // Organizers
+  { id: "o1", name: "Dining Table Organizer", description: "Handcrafted Sheesham wood dining organizer designed to keep essentials tidy with rustic elegance.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
+  { id: "o2", name: "Wooden Table Organizer", description: "Versatile wooden organizer designed to declutter essentials while adding natural warmth.", material: "Natural Wood", category: "Organizers", image: productOrganizers },
+  { id: "o3", name: "Office Organizer with Drawer", description: "Desk organizer featuring compartments for stationery and a sliding drawer for improved organization.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
+  { id: "o4", name: "Office Organizer with Slots", description: "Compact organizer designed with ventilated slots for holding remote controls, phones, and stationery.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
+  { id: "o5", name: "Cup Plate Stand", description: "Wooden stand with angled slots for organizing cups and plates elegantly.", material: "Natural Wood", category: "Organizers", image: productOrganizers },
+  { id: "o6", name: "Wooden Pen Stand", description: "Modern slatted wooden pen stand combining traditional craftsmanship with contemporary design.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
+  { id: "o7", name: "Minimal Wooden Pen Stand", description: "Minimal pen stand with elegant cut-out slots designed for stylish desk organization.", material: "Natural Wood", category: "Organizers", image: productOrganizers },
+
+  // Utility
+  { id: "u1", name: "Wooden Tissue Paper Box", description: "Sleek handcrafted wooden tissue box that enhances interior decor with natural elegance.", material: "Sheesham Wood", category: "Utility Products", image: productUtility },
+  { id: "u2", name: "Wooden Tissue Paper Stand", description: "Elegant tissue holder inspired by vintage post barrier designs, perfect for desks or entryways.", material: "Sheesham Wood", category: "Utility Products", image: productUtility },
+  { id: "u3", name: "Round Lid Storage Box", description: "Elegant wooden container featuring checkered wood pattern and a round lid with metal knob.", material: "Mixed Wood", category: "Utility Products", image: productUtility },
+
+  // Bar
+  { id: "b1", name: "Wooden Shot Glass Stand", description: "Elegant wooden stand designed to showcase shot glasses while adding sophistication to your bar.", material: "Natural Wood", category: "Bar Accessories", image: productBar },
+
+  // Traditional
+  { id: "tr1", name: "Camel Print Tray", description: "Traditional Rajasthani camel print wooden serving tray, blending heritage art with functional design.", material: "Wood + Traditional Prints", category: "Traditional Series", image: productTraditional },
+  { id: "tr2", name: "Bandhej Print Tray", description: "Vibrant Bandhej pattern printed wooden tray celebrating traditional Indian tie-dye artistry.", material: "Wood + Traditional Prints", category: "Traditional Series", image: productTraditional },
+  { id: "tr3", name: "Traditional Wedding Print Tray", description: "Festive wedding-themed printed wooden tray perfect for celebrations and gifting.", material: "Wood + Traditional Prints", category: "Traditional Series", image: productTraditional },
+
+  // Printed
+  { id: "p1", name: "Golden Floral Print Tray", description: "Elegant golden floral pattern printed on premium wood, creating a luxurious serving piece.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
+  { id: "p2", name: "Dark Sea Green Print Tray", description: "Soothing dark sea green printed wooden tray with intricate floral motifs.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
+  { id: "p3", name: "White Multicolor Print Tray", description: "Vibrant multicolor floral design on a white base wooden tray for cheerful serving.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
+  { id: "p4", name: "Purple Print Tray", description: "Rich purple printed wooden tray with ornate patterns for a regal serving experience.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
+];
+
+export const WHATSAPP_NUMBER = "916377853655";
+
+export const getWhatsAppLink = (productName: string) => {
+  const message = encodeURIComponent(
+    `Hello AYRA,\nI would like to order the following product:\n\nProduct Name: ${productName}\nQuantity:\nCity:\n\nPlease share price and delivery details.`
+  );
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+};
+
+export const getWhatsAppGeneral = () => {
+  return `https://wa.me/${WHATSAPP_NUMBER}`;
+};
