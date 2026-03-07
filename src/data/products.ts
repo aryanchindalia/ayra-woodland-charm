@@ -12,6 +12,12 @@ import productOvalChopper from "@/assets/product-oval-chopper.jpg";
 import productCupsTray from "@/assets/product-cups-tray.jpg";
 import productStorageJars from "@/assets/product-storage-jars.jpg";
 import productTrivet from "@/assets/product-trivet.jpg";
+import productTrayExquisite from "@/assets/product-tray-exquisite.jpg";
+import productTrayBluePottery from "@/assets/product-tray-blue-pottery.jpg";
+import productTrayDualTone from "@/assets/product-tray-dual-tone.png";
+import productTrayElegant from "@/assets/product-tray-elegant.png";
+import productTrayOval from "@/assets/product-tray-oval.png";
+import productTrayApple from "@/assets/product-tray-apple.png";
 
 export type Product = {
   id: string;
