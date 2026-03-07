@@ -21,8 +21,8 @@ const categoryCards = [
   { name: "Organizers", image: productOrganizers },
   { name: "Utility Products", image: productUtility },
   { name: "Bar Accessories", image: productBar },
-  { name: "Printed Series", image: productPrinted },
-  { name: "Traditional Series", image: productTraditional },
+  { name: "Printed Series Trays", image: productPrinted },
+  { name: "Traditional Series Trays", image: productTraditional },
 ];
 
 const HomePage = () => {
