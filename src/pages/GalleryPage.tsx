@@ -1,28 +1,26 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import productKitchen from "@/assets/product-kitchen.jpg";
-import productTrays from "@/assets/product-trays.jpg";
-import productDecor from "@/assets/product-decor.jpg";
-import productOrganizers from "@/assets/product-organizers.jpg";
-import productPrinted from "@/assets/product-printed.jpg";
-import productTraditional from "@/assets/product-traditional.jpg";
-import productBar from "@/assets/product-bar.jpg";
-import productUtility from "@/assets/product-utility.jpg";
-import heroWooden from "@/assets/hero-wooden.jpg";
-import aboutCraftsmanship from "@/assets/about-craftsmanship.jpg";
+import { products } from "@/data/products";
 
-const galleryImages = [
-  { src: heroWooden, label: "Premium Collection" },
-  { src: productKitchen, label: "Kitchen Essentials" },
-  { src: productTrays, label: "Serving Trays" },
-  { src: productDecor, label: "Home Decor" },
-  { src: productOrganizers, label: "Organizers" },
-  { src: productPrinted, label: "Printed Trays" },
-  { src: productTraditional, label: "Traditional Series" },
-  { src: productBar, label: "Bar Accessories" },
-  { src: productUtility, label: "Utility Products" },
-  { src: aboutCraftsmanship, label: "Craftsmanship" },
+const gallerySections = [
+  { label: "Kitchen Essentials", category: "Kitchen Essentials" },
+  { label: "Wooden Trays", category: "Wooden Trays" },
+  { label: "Home Decor", category: "Home Decor" },
+  { label: "Organizers", category: "Organizers" },
+  { label: "Utility Products", category: "Utility Products" },
+  { label: "Bar Accessories", category: "Bar Accessories" },
+  { label: "Printed Series Trays", category: "Printed Series Trays" },
+  { label: "Traditional Series Trays", category: "Traditional Series Trays" },
+  { label: "Table Lamps", category: "Table Lamps" },
 ];
+
+const galleryImages = gallerySections
+  .map((section) => {
+    const product = products.find((p) => p.category === section.category);
+    if (!product) return null;
+    return { src: product.image, label: section.label };
+  })
+  .filter((img): img is { src: string; label: string } => img !== null);
 
 const GalleryPage = () => {
   const [selected, setSelected] = useState<string | null>(null);

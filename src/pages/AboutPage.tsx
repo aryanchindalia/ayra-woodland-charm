@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
-import aboutImage from "@/assets/about-craftsmanship.jpg";
-import heroWooden from "@/assets/hero-wooden.jpg";
+import aboutImage from "@/assets/crafts.png";
+import heroWooden from "@/assets/hero-about-shared.png";
 import { Leaf, Hammer, TreePine, Gem } from "lucide-react";
+import TrademarkMark from "@/components/TrademarkMark";
 
 const values = [
   { icon: Hammer, title: "Handcrafted", text: "Each product is made by skilled artisans with meticulous attention to detail." },
@@ -15,10 +16,16 @@ const AboutPage = () => {
     <div className="pt-20 md:pt-24">
       {/* Hero */}
       <section className="relative h-[50vh] md:h-[60vh] flex items-center justify-center overflow-hidden">
-        <img src={heroWooden} alt="AYRA products" className="absolute inset-0 w-full h-full object-cover" />
+        <img src={heroWooden} alt="AYRA™ products" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/50" />
         <div className="relative z-10 text-center px-4">
-          <h1 className="font-heading text-4xl md:text-6xl font-bold text-cream">About AYRA</h1>
+          <h1 className="font-heading text-4xl md:text-6xl font-bold text-cream">
+            About{" "}
+            <span className="inline-flex items-start">
+              AYRA
+              <TrademarkMark />
+            </span>
+          </h1>
         </div>
       </section>
 
@@ -41,9 +48,20 @@ const AboutPage = () => {
               transition={{ duration: 0.8 }}
             >
               <p className="font-body text-xs tracking-[0.3em] uppercase text-copper mb-4">Our Story</p>
-              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-6">The Wooden Studio</h2>
+              <h2 className="font-heading text-3xl md:text-4xl font-bold text-foreground mb-6">
+                <span className="inline-flex items-start">
+                  AYRA
+                  <TrademarkMark />
+                </span>{" "}
+                The Wooden Studio
+              </h2>
               <div className="space-y-4 font-body text-muted-foreground leading-relaxed">
-                <p>AYRA is a premium destination for handcrafted wooden products designed with elegance, durability, and natural beauty.</p>
+                <p>
+                  <span className="inline-flex items-start">
+                    AYRA
+                  </span>{" "}
+                  is a premium destination for handcrafted wooden products designed with elegance, durability, and natural beauty.
+                </p>
                 <p>Our skilled artisans create high-quality wooden products ranging from kitchen accessories and trays to decorative pieces and organizers.</p>
                 <p>Each item celebrates the natural textures and grains of wood while ensuring functionality for everyday living.</p>
                 <p>We responsibly source wood and ensure each product blends sustainability with traditional craftsmanship.</p>

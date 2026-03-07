@@ -15,8 +15,13 @@ import productUtilTissueBox from "@/assets/product-utility-tissue-box.png";
 import productUtilTissueStand from "@/assets/product-utility-tissue-stand.png";
 import productUtilStorageBox from "@/assets/product-utility-storage-box.png";
 import productBar from "@/assets/product-bar.jpg";
-import productTraditional from "@/assets/product-traditional.jpg";
-import productPrinted from "@/assets/product-printed.jpg";
+import productTraditionalCamel from "@/assets/product-traditional-camel.png";
+import productTraditionalBandhej from "@/assets/product-traditional-bandhej.png";
+import productTraditionalWedding from "@/assets/product-traditional-wedding.png";
+import productPrintedGoldenFloral from "@/assets/product-printed-golden-floral.png";
+import productPrintedDarkSeaGreen from "@/assets/product-printed-dark-sea-green.png";
+import productPrintedWhiteMulticolor from "@/assets/product-printed-white-multicolor.png";
+import productPrintedPurple from "@/assets/product-printed-purple.png";
 import productChaklaBelan from "@/assets/product-chakla-belan.jpg";
 import productChopperRect from "@/assets/product-chopper-rect.jpg";
 import productOvalChopper from "@/assets/product-oval-chopper.jpg";
@@ -29,6 +34,15 @@ import productTrayDualTone from "@/assets/product-tray-dual-tone.png";
 import productTrayElegant from "@/assets/product-tray-elegant.png";
 import productTrayOval from "@/assets/product-tray-oval.png";
 import productTrayApple from "@/assets/product-tray-apple.png";
+import productTableLampL1 from "@/assets/product-table-lamp-l1.png";
+import productTableLampL2 from "@/assets/product-table-lamp-l2.png";
+import productTableLampL3 from "@/assets/product-table-lamp-l3.png";
+import productTableLampL4 from "@/assets/product-table-lamp-l4.png";
+import productTableLampL5 from "@/assets/product-table-lamp-l5.png";
+import productTableLampL6 from "@/assets/product-table-lamp-l6.png";
+import productTableLampL7 from "@/assets/product-table-lamp-l7.png";
+import productTableLampL8 from "@/assets/product-table-lamp-l8.png";
+import productTableLampL9 from "@/assets/product-table-lamp-l9.png";
 
 export type Product = {
   id: string;
@@ -41,6 +55,7 @@ export type Product = {
 
 export const categories = [
   "All",
+  "Table Lamps",
   "Kitchen Essentials",
   "Wooden Trays",
   "Home Decor",
@@ -63,8 +78,8 @@ export const products: Product[] = [
   // Trays
   { id: "t1", name: "Exquisite Wooden Tray Set", description: "Natural wooden tray set showcasing rich wood grains, combining timeless beauty with functional serving design.", material: "Natural Wood", category: "Wooden Trays", image: productTrayExquisite },
   { id: "t2", name: "Blue Pottery Wooden Tray", description: "Elegant tray combining natural wood with handcrafted blue pottery tiles, creating a beautiful serving piece.", material: "Wood + Blue Pottery", category: "Wooden Trays", image: productTrayBluePottery },
-  { id: "t3", name: "Dual Tone Wooden Tray", description: "Handcrafted tray made from Sheesham and Pine wood creating striking dual-tone contrast.", material: "Sheesham + Pine Wood", category: "Wooden Trays", image: productTrayDualTone },
-  { id: "t4", name: "Elegant Wooden Tray", description: "Round serving tray made from mango wood with smooth finish and built-in handles for easy serving.", material: "Mango Wood", category: "Wooden Trays", image: productTrayElegant },
+  { id: "t3", name: "Classic Wooden Tray", description: "Handcrafted tray made from Sheesham creating striking dual-tone contrast.", material: "Sheesham", category: "Wooden Trays", image: productTrayDualTone },
+  { id: "t4", name: "Elegant Wooden Tray", description: "Round serving tray made from sheesham wood with smooth finish and built-in handles for easy serving.", material: "Sheesham Wood", category: "Wooden Trays", image: productTrayElegant },
   { id: "t5", name: "Oval Wooden Tray / Platter", description: "Elegant oval wooden tray designed for serving or decorative display.", material: "Natural Wood", category: "Wooden Trays", image: productTrayOval },
   { id: "t6", name: "Apple Tray / Platter", description: "Handcrafted apple-shaped wooden tray ideal for snacks, decor, or small item organization.", material: "Natural Wood", category: "Wooden Trays", image: productTrayApple },
 
@@ -90,22 +105,33 @@ export const products: Product[] = [
   { id: "b1", name: "Wooden Shot Glass Stand", description: "Elegant wooden stand designed to showcase shot glasses while adding sophistication to your bar.", material: "Natural Wood", category: "Bar Accessories", image: productBar },
 
   // Traditional
-  { id: "tr1", name: "Camel Print Tray", description: "Traditional Rajasthani camel print wooden serving tray, blending heritage art with functional design.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditional },
-  { id: "tr2", name: "Bandhej Print Tray", description: "Vibrant Bandhej pattern printed wooden tray celebrating traditional Indian tie-dye artistry.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditional },
-  { id: "tr3", name: "Traditional Wedding Print Tray", description: "Festive wedding-themed printed wooden tray perfect for celebrations and gifting.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditional },
+  { id: "tr1", name: "Camel Print Tray", description: "Traditional Rajasthani camel print wooden serving tray, blending heritage art with functional design.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditionalCamel },
+  { id: "tr2", name: "Bandhej Print Tray", description: "Vibrant Bandhej pattern printed wooden tray celebrating traditional Indian tie-dye artistry.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditionalBandhej },
+  { id: "tr3", name: "Traditional Wedding Print Tray", description: "Festive wedding-themed printed wooden tray perfect for celebrations and gifting.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditionalWedding },
 
   // Printed
-  { id: "p1", name: "Golden Floral Print Tray", description: "Elegant golden floral pattern printed on premium wood, creating a luxurious serving piece.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
-  { id: "p2", name: "Dark Sea Green Print Tray", description: "Soothing dark sea green printed wooden tray with intricate floral motifs.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
-  { id: "p3", name: "White Multicolor Print Tray", description: "Vibrant multicolor floral design on a white base wooden tray for cheerful serving.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
-  { id: "p4", name: "Purple Print Tray", description: "Rich purple printed wooden tray with ornate patterns for a regal serving experience.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
+  { id: "p1", name: "Golden Floral Print Tray", description: "Elegant golden floral pattern printed on premium wood, creating a luxurious serving piece.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrintedGoldenFloral },
+  { id: "p2", name: "Dark Sea Green Print Tray", description: "Soothing dark sea green printed wooden tray with intricate floral motifs.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrintedDarkSeaGreen },
+  { id: "p3", name: "White Multicolor Print Tray", description: "Vibrant multicolor floral design on a white base wooden tray for cheerful serving.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrintedWhiteMulticolor },
+  { id: "p4", name: "Purple Print Tray", description: "Rich purple printed wooden tray with ornate patterns for a regal serving experience.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrintedPurple },
+
+  // Table Lamps
+  { id: "l1", name: "The Ember Arch", description: "A minimalist fusion of reclaimed wood and industrial warmth, designed to cast the perfect glow on your brightest ideas.", material: "Wood + Edison Bulb", category: "Table Lamps", image: productTableLampL1 },
+  { id: "l2", name: "The Luminous Lattice", description: "A handcrafted wooden beacon that transforms light into art through its architectural slatted design.", material: "Wood + Slatted Shade", category: "Table Lamps", image: productTableLampL2 },
+  { id: "l3", name: "The Woven Weaver", description: "An elegant blend of mid-century cane textures and rich wood, casting a soft, dappled glow across your desk.", material: "Wood + Cane Weave", category: "Table Lamps", image: productTableLampL3 },
+  { id: "l4", name: "The Jute Junction", description: "A rustic-chic accent featuring hand-wrapped jute twine that grounds your decor with an earthy, artisanal touch.", material: "Wood + Jute Twine", category: "Table Lamps", image: productTableLampL4 },
+  { id: "l5", name: "The Jaali Jewel", description: "An intricate decorative masterpiece that uses traditional floral fretwork to transform light into a mesmerizing pattern of shadows.", material: "Wood + Jaali Panel", category: "Table Lamps", image: productTableLampL5 },
+  { id: "l6", name: "The Glow Weave", description: "Artisanal hand-woven rattan meets a circular solid wood base to create a cozy, modern ambiance for any room.", material: "Wood + Hand-Woven Rattan", category: "Table Lamps", image: productTableLampL6 },
+  { id: "l7", name: "The Azure Prism", description: "A bold contemporary accent featuring a vibrant blue geometric cutout that projects sharp, modern shadows across your space.", material: "Wood + Geometric Accent Panel", category: "Table Lamps", image: productTableLampL7 },
+  { id: "l8", name: "The Timber Tesla", description: "A gravity-defying industrial statement piece that pairs a suspended Edison bulb with a bold, architectural wooden frame.", material: "Wood + Edison Bulb", category: "Table Lamps", image: productTableLampL8 },
+  { id: "l9", name: "The Rattan Radiance", description: "A cozy bedside companion featuring a cylindrical hand-woven rattan shade supported by a sturdy, cross-base wooden frame.", material: "Wood + Hand-Woven Rattan", category: "Table Lamps", image: productTableLampL9 },
 ];
 
 export const WHATSAPP_NUMBER = "916377853655";
 
 export const getWhatsAppLink = (productName: string) => {
   const message = encodeURIComponent(
-    `Hello AYRA,\nI would like to order the following product:\n\nProduct Name: ${productName}\nQuantity:\nCity:\n\nPlease share price and delivery details.`
+    `Hello AYRA™,\nI would like to order the following product:\n\nProduct Name: ${productName}\nQuantity:\nCity:\n\nPlease share price and delivery details.`
   );
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 };

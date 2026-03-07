@@ -55,17 +55,6 @@ const ContactPage = () => {
               viewport={{ once: true }}
               className="space-y-8"
             >
-              <div className="flex items-start gap-4">
-                <MapPin size={20} className="text-copper mt-1 flex-shrink-0" />
-                <div>
-                  <h3 className="font-heading text-lg font-semibold text-foreground mb-1">Store</h3>
-                  <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                    Hotel Highway Haveli NH-52<br />
-                    Jaipur-Bikaner Bypass Rd Tiraha<br />
-                    Bhadhadar-332315, Rajasthan
-                  </p>
-                </div>
-              </div>
 
               <div className="flex items-start gap-4">
                 <MapPin size={20} className="text-copper mt-1 flex-shrink-0" />

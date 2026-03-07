@@ -1,15 +1,47 @@
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { products, categories } from "@/data/products";
+import { MessageCircle, ZoomIn, ZoomOut } from "lucide-react";
+import { products, categories, getWhatsAppLink, type Product } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
 import { motion } from "framer-motion";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
 
 const ProductsPage = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const initialCategory = searchParams.get("category") || "All";
   const [activeCategory, setActiveCategory] = useState(initialCategory);
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const [zoomLevel, setZoomLevel] = useState(1);
 
-  const filtered = activeCategory === "All" ? products : products.filter((p) => p.category === activeCategory);
+  const allProductsOrdered = [
+    ...products.filter((p) => p.category !== "Table Lamps"),
+    ...products.filter((p) => p.category === "Table Lamps"),
+  ];
+  const filtered = activeCategory === "All" ? allProductsOrdered : products.filter((p) => p.category === activeCategory);
+
+  const openProductPreview = (product: Product) => {
+    setSelectedProduct(product);
+    setZoomLevel(1);
+  };
+
+  const handlePreviewOpenChange = (open: boolean) => {
+    if (!open) {
+      setSelectedProduct(null);
+      setZoomLevel(1);
+    }
+  };
+
+  const zoomIn = () => {
+    setZoomLevel((prev) => Math.min(2.5, prev + 0.25));
+  };
+
+  const zoomOut = () => {
+    setZoomLevel((prev) => Math.max(1, prev - 0.25));
+  };
+
+  const toggleZoom = () => {
+    setZoomLevel((prev) => (prev > 1 ? 1 : 1.75));
+  };
 
   const handleCategory = (cat: string) => {
     setActiveCategory(cat);
@@ -55,9 +87,68 @@ const ProductsPage = () => {
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
           >
             {filtered.map((product) => (
-              <ProductCard key={product.id} product={product} />
+              <ProductCard key={product.id} product={product} onPreview={openProductPreview} />
             ))}
           </motion.div>
+
+          <Dialog open={Boolean(selectedProduct)} onOpenChange={handlePreviewOpenChange}>
+            <DialogContent className="max-w-5xl p-0 border-0 bg-transparent shadow-none">
+              {selectedProduct && (
+                <div className="overflow-hidden rounded-lg bg-card">
+                  <div className="relative max-h-[62vh] overflow-auto bg-muted/30">
+                    <img
+                      src={selectedProduct.image}
+                      alt={selectedProduct.name}
+                      className="w-full h-auto object-contain transition-transform duration-300 cursor-zoom-in"
+                      style={{ transform: `scale(${zoomLevel})`, transformOrigin: "center center" }}
+                      onClick={toggleZoom}
+                    />
+                    <div className="absolute left-4 top-4 flex items-center gap-1 rounded border border-border bg-background/90 px-2 py-1 backdrop-blur-sm">
+                      <button
+                        type="button"
+                        onClick={zoomOut}
+                        disabled={zoomLevel <= 1}
+                        className="inline-flex h-8 w-8 items-center justify-center rounded text-foreground transition hover:bg-muted disabled:opacity-50 disabled:cursor-not-allowed"
+                        aria-label="Zoom out"
+                      >
+                        <ZoomOut size={16} />
+                      </button>
+                      <span className="min-w-[3rem] text-center font-body text-xs text-foreground">{Math.round(zoomLevel * 100)}%</span>
+                      <button
+                        type="button"
+                        onClick={zoomIn}
+                        disabled={zoomLevel >= 2.5}
+                        className="inline-flex h-8 w-8 items-center justify-center rounded text-foreground transition hover:bg-muted disabled:opacity-50 disabled:cursor-not-allowed"
+                        aria-label="Zoom in"
+                      >
+                        <ZoomIn size={16} />
+                      </button>
+                    </div>
+                  </div>
+                  <div className="p-6 md:p-8">
+                    <p className="font-body text-[11px] tracking-[0.25em] uppercase text-copper mb-3">
+                      {selectedProduct.material}
+                    </p>
+                    <h2 className="font-heading text-3xl md:text-4xl text-foreground mb-4 leading-tight">
+                      {selectedProduct.name}
+                    </h2>
+                    <p className="font-body text-base md:text-lg text-muted-foreground leading-relaxed mb-8">
+                      {selectedProduct.description}
+                    </p>
+                    <a
+                      href={getWhatsAppLink(selectedProduct.name)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-3 bg-[hsl(142,70%,35%)] text-[hsl(0,0%,100%)] px-6 py-3 text-sm tracking-[0.2em] uppercase font-body font-medium transition-all duration-300 hover:bg-[hsl(142,70%,30%)] rounded-sm"
+                    >
+                      <MessageCircle size={18} />
+                      Order on WhatsApp
+                    </a>
+                  </div>
+                </div>
+              )}
+            </DialogContent>
+          </Dialog>
         </div>
       </section>
     </div>

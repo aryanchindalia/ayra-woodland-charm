@@ -1,15 +1,39 @@
+import type { KeyboardEvent } from "react";
 import { MessageCircle } from "lucide-react";
 import { type Product, getWhatsAppLink } from "@/data/products";
 import { motion } from "framer-motion";
 
-const ProductCard = ({ product }: { product: Product }) => {
+type ProductCardProps = {
+  product: Product;
+  onPreview?: (product: Product) => void;
+};
+
+const ProductCard = ({ product, onPreview }: ProductCardProps) => {
+  const handlePreview = () => {
+    onPreview?.(product);
+  };
+
+  const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (!onPreview) return;
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      handlePreview();
+    }
+  };
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5 }}
-      className="group bg-card rounded overflow-hidden"
+      role={onPreview ? "button" : undefined}
+      tabIndex={onPreview ? 0 : undefined}
+      onKeyDown={handleKeyDown}
+      onClick={onPreview ? handlePreview : undefined}
+      className={`group bg-card rounded overflow-hidden ${
+        onPreview ? "cursor-pointer focus:outline-none focus:ring-2 focus:ring-copper/50 focus:ring-offset-2" : ""
+      }`}
     >
       <div className="aspect-square overflow-hidden">
         <img
@@ -33,6 +57,7 @@ const ProductCard = ({ product }: { product: Product }) => {
           href={getWhatsAppLink(product.name)}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={(event) => event.stopPropagation()}
           className="inline-flex items-center gap-2 bg-[hsl(142,70%,35%)] text-[hsl(0,0%,100%)] px-5 py-2.5 text-xs tracking-[0.15em] uppercase font-body font-medium transition-all duration-300 hover:bg-[hsl(142,70%,30%)] rounded-sm"
         >
           <MessageCircle size={14} />
