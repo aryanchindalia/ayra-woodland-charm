@@ -8,6 +8,8 @@ import productTraditional from "@/assets/product-traditional.jpg";
 import productPrinted from "@/assets/product-printed.jpg";
 import productChaklaBelan from "@/assets/product-chakla-belan.jpg";
 import productChopperRect from "@/assets/product-chopper-rect.jpg";
+import productOvalChopper from "@/assets/product-oval-chopper.jpg";
+import productCupsTray from "@/assets/product-cups-tray.jpg";
 
 export type Product = {
   id: string;
