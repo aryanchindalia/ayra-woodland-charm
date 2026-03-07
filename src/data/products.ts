@@ -11,6 +11,9 @@ import productOrgCupStand from "@/assets/product-organizer-cup-stand.png";
 import productOrgPenStand from "@/assets/product-organizer-pen-stand.png";
 import productOrgPenMinimal from "@/assets/product-organizer-pen-minimal.png";
 import productUtility from "@/assets/product-utility.jpg";
+import productUtilTissueBox from "@/assets/product-utility-tissue-box.png";
+import productUtilTissueStand from "@/assets/product-utility-tissue-stand.png";
+import productUtilStorageBox from "@/assets/product-utility-storage-box.png";
 import productBar from "@/assets/product-bar.jpg";
 import productTraditional from "@/assets/product-traditional.jpg";
 import productPrinted from "@/assets/product-printed.jpg";
@@ -79,9 +82,9 @@ export const products: Product[] = [
   { id: "o7", name: "Minimal Wooden Pen Stand", description: "Minimal pen stand with elegant cut-out slots designed for stylish desk organization.", material: "Natural Wood", category: "Organizers", image: productOrgPenMinimal },
 
   // Utility
-  { id: "u1", name: "Wooden Tissue Paper Box", description: "Sleek handcrafted wooden tissue box that enhances interior decor with natural elegance.", material: "Sheesham Wood", category: "Utility Products", image: productUtility },
-  { id: "u2", name: "Wooden Tissue Paper Stand", description: "Elegant tissue holder inspired by vintage post barrier designs, perfect for desks or entryways.", material: "Sheesham Wood", category: "Utility Products", image: productUtility },
-  { id: "u3", name: "Round Lid Storage Box", description: "Elegant wooden container featuring checkered wood pattern and a round lid with metal knob.", material: "Mixed Wood", category: "Utility Products", image: productUtility },
+  { id: "u1", name: "Wooden Tissue Paper Box", description: "Sleek handcrafted wooden tissue box that enhances interior decor with natural elegance.", material: "Sheesham Wood", category: "Utility Products", image: productUtilTissueBox },
+  { id: "u2", name: "Wooden Tissue Paper Stand", description: "Elegant tissue holder inspired by vintage post barrier designs, perfect for desks or entryways.", material: "Sheesham Wood", category: "Utility Products", image: productUtilTissueStand },
+  { id: "u3", name: "Round Lid Storage Box", description: "Elegant wooden container featuring checkered wood pattern and a round lid with metal knob.", material: "Mixed Wood", category: "Utility Products", image: productUtilStorageBox },
 
   // Bar
   { id: "b1", name: "Wooden Shot Glass Stand", description: "Elegant wooden stand designed to showcase shot glasses while adding sophistication to your bar.", material: "Natural Wood", category: "Bar Accessories", image: productBar },
