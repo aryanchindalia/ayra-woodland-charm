@@ -10,6 +10,7 @@ import productChaklaBelan from "@/assets/product-chakla-belan.jpg";
 import productChopperRect from "@/assets/product-chopper-rect.jpg";
 import productOvalChopper from "@/assets/product-oval-chopper.jpg";
 import productCupsTray from "@/assets/product-cups-tray.jpg";
+import productStorageJars from "@/assets/product-storage-jars.jpg";
 
 export type Product = {
   id: string;
