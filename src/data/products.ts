@@ -11,6 +11,7 @@ import productChopperRect from "@/assets/product-chopper-rect.jpg";
 import productOvalChopper from "@/assets/product-oval-chopper.jpg";
 import productCupsTray from "@/assets/product-cups-tray.jpg";
 import productStorageJars from "@/assets/product-storage-jars.jpg";
+import productTrivet from "@/assets/product-trivet.jpg";
 
 export type Product = {
   id: string;
@@ -40,7 +41,7 @@ export const products: Product[] = [
   { id: "k3", name: "Wooden Rolling Pin & Board Set", description: "Premium Sheesham wood chakla belan set with smooth polished surface ensuring effortless rolling and traditional cooking convenience.", material: "Sheesham Wood", category: "Kitchen Essentials", image: productChaklaBelan },
   { id: "k4", name: "Wooden Storage Jars", description: "Elegant wooden storage jars crafted from natural wood, ideal for storing kitchen essentials while adding rustic charm.", material: "Natural Wood", category: "Kitchen Essentials", image: productStorageJars },
   { id: "k5", name: "Wooden Cups & Tray Set", description: "Beautiful wooden tray and cup set crafted from sustainable wood, blending rustic aesthetics with modern elegance.", material: "Natural Wood", category: "Kitchen Essentials", image: productCupsTray },
-  { id: "k6", name: "Blue Pottery Trivet", description: "Circular wooden trivet featuring handcrafted blue pottery tile inlay, protecting surfaces while adding artistic flair.", material: "Wood + Blue Pottery Tile", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k6", name: "Blue Pottery Trivet", description: "Circular wooden trivet featuring handcrafted blue pottery tile inlay, protecting surfaces while adding artistic flair.", material: "Wood + Blue Pottery Tile", category: "Kitchen Essentials", image: productTrivet },
 
   // Trays
   { id: "t1", name: "Exquisite Wooden Tray Set", description: "Natural wooden tray set showcasing rich wood grains, combining timeless beauty with functional serving design.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
