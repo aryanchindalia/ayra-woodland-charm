@@ -2,6 +2,13 @@ import productKitchen from "@/assets/product-kitchen.jpg";
 import productTrays from "@/assets/product-trays.jpg";
 import productDecor from "@/assets/product-decor.jpg";
 import productOrganizers from "@/assets/product-organizers.jpg";
+import productOrgDining from "@/assets/product-organizer-dining.png";
+import productOrgTable from "@/assets/product-organizer-table.png";
+import productOrgOfficeDrawer from "@/assets/product-organizer-office-drawer.png";
+import productOrgOfficeSlots from "@/assets/product-organizer-office-slots.png";
+import productOrgCupStand from "@/assets/product-organizer-cup-stand.png";
+import productOrgPenStand from "@/assets/product-organizer-pen-stand.png";
+import productOrgPenMinimal from "@/assets/product-organizer-pen-minimal.png";
 import productUtility from "@/assets/product-utility.jpg";
 import productBar from "@/assets/product-bar.jpg";
 import productTraditional from "@/assets/product-traditional.jpg";
@@ -62,13 +69,13 @@ export const products: Product[] = [
   { id: "d2", name: "Wooden Incense & Dhoop Holder", description: "Elegant handcrafted wooden incense holder designed for safe and stylish aromatic experiences.", material: "Natural Wood", category: "Home Decor", image: productDecor },
 
   // Organizers
-  { id: "o1", name: "Dining Table Organizer", description: "Handcrafted Sheesham wood dining organizer designed to keep essentials tidy with rustic elegance.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
-  { id: "o2", name: "Wooden Table Organizer", description: "Versatile wooden organizer designed to declutter essentials while adding natural warmth.", material: "Natural Wood", category: "Organizers", image: productOrganizers },
-  { id: "o3", name: "Office Organizer with Drawer", description: "Desk organizer featuring compartments for stationery and a sliding drawer for improved organization.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
-  { id: "o4", name: "Office Organizer with Slots", description: "Compact organizer designed with ventilated slots for holding remote controls, phones, and stationery.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
-  { id: "o5", name: "Cup Plate Stand", description: "Wooden stand with angled slots for organizing cups and plates elegantly.", material: "Natural Wood", category: "Organizers", image: productOrganizers },
-  { id: "o6", name: "Wooden Pen Stand", description: "Modern slatted wooden pen stand combining traditional craftsmanship with contemporary design.", material: "Sheesham Wood", category: "Organizers", image: productOrganizers },
-  { id: "o7", name: "Minimal Wooden Pen Stand", description: "Minimal pen stand with elegant cut-out slots designed for stylish desk organization.", material: "Natural Wood", category: "Organizers", image: productOrganizers },
+  { id: "o1", name: "Dining Table Organizer", description: "Handcrafted Sheesham wood dining organizer designed to keep essentials tidy with rustic elegance.", material: "Sheesham Wood", category: "Organizers", image: productOrgDining },
+  { id: "o2", name: "Wooden Table Organizer", description: "Versatile wooden organizer designed to declutter essentials while adding natural warmth.", material: "Natural Wood", category: "Organizers", image: productOrgTable },
+  { id: "o3", name: "Office Organizer with Drawer", description: "Desk organizer featuring compartments for stationery and a sliding drawer for improved organization.", material: "Sheesham Wood", category: "Organizers", image: productOrgOfficeDrawer },
+  { id: "o4", name: "Office Organizer with Slots", description: "Compact organizer designed with ventilated slots for holding remote controls, phones, and stationery.", material: "Sheesham Wood", category: "Organizers", image: productOrgOfficeSlots },
+  { id: "o5", name: "Cup Plate Stand", description: "Wooden stand with angled slots for organizing cups and plates elegantly.", material: "Natural Wood", category: "Organizers", image: productOrgCupStand },
+  { id: "o6", name: "Wooden Pen Stand", description: "Modern slatted wooden pen stand combining traditional craftsmanship with contemporary design.", material: "Sheesham Wood", category: "Organizers", image: productOrgPenStand },
+  { id: "o7", name: "Minimal Wooden Pen Stand", description: "Minimal pen stand with elegant cut-out slots designed for stylish desk organization.", material: "Natural Wood", category: "Organizers", image: productOrgPenMinimal },
 
   // Utility
   { id: "u1", name: "Wooden Tissue Paper Box", description: "Sleek handcrafted wooden tissue box that enhances interior decor with natural elegance.", material: "Sheesham Wood", category: "Utility Products", image: productUtility },
