@@ -30,8 +30,8 @@ export const categories = [
   "Organizers",
   "Utility Products",
   "Bar Accessories",
-  "Printed Series",
-  "Traditional Series",
+  "Printed Series Trays",
+  "Traditional Series Trays",
 ];
 
 export const products: Product[] = [
@@ -73,15 +73,15 @@ export const products: Product[] = [
   { id: "b1", name: "Wooden Shot Glass Stand", description: "Elegant wooden stand designed to showcase shot glasses while adding sophistication to your bar.", material: "Natural Wood", category: "Bar Accessories", image: productBar },
 
   // Traditional
-  { id: "tr1", name: "Camel Print Tray", description: "Traditional Rajasthani camel print wooden serving tray, blending heritage art with functional design.", material: "Wood + Traditional Prints", category: "Traditional Series", image: productTraditional },
-  { id: "tr2", name: "Bandhej Print Tray", description: "Vibrant Bandhej pattern printed wooden tray celebrating traditional Indian tie-dye artistry.", material: "Wood + Traditional Prints", category: "Traditional Series", image: productTraditional },
-  { id: "tr3", name: "Traditional Wedding Print Tray", description: "Festive wedding-themed printed wooden tray perfect for celebrations and gifting.", material: "Wood + Traditional Prints", category: "Traditional Series", image: productTraditional },
+  { id: "tr1", name: "Camel Print Tray", description: "Traditional Rajasthani camel print wooden serving tray, blending heritage art with functional design.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditional },
+  { id: "tr2", name: "Bandhej Print Tray", description: "Vibrant Bandhej pattern printed wooden tray celebrating traditional Indian tie-dye artistry.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditional },
+  { id: "tr3", name: "Traditional Wedding Print Tray", description: "Festive wedding-themed printed wooden tray perfect for celebrations and gifting.", material: "Wood + Traditional Prints", category: "Traditional Series Trays", image: productTraditional },
 
   // Printed
-  { id: "p1", name: "Golden Floral Print Tray", description: "Elegant golden floral pattern printed on premium wood, creating a luxurious serving piece.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
-  { id: "p2", name: "Dark Sea Green Print Tray", description: "Soothing dark sea green printed wooden tray with intricate floral motifs.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
-  { id: "p3", name: "White Multicolor Print Tray", description: "Vibrant multicolor floral design on a white base wooden tray for cheerful serving.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
-  { id: "p4", name: "Purple Print Tray", description: "Rich purple printed wooden tray with ornate patterns for a regal serving experience.", material: "Wood + Decorative Prints", category: "Printed Series", image: productPrinted },
+  { id: "p1", name: "Golden Floral Print Tray", description: "Elegant golden floral pattern printed on premium wood, creating a luxurious serving piece.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
+  { id: "p2", name: "Dark Sea Green Print Tray", description: "Soothing dark sea green printed wooden tray with intricate floral motifs.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
+  { id: "p3", name: "White Multicolor Print Tray", description: "Vibrant multicolor floral design on a white base wooden tray for cheerful serving.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
+  { id: "p4", name: "Purple Print Tray", description: "Rich purple printed wooden tray with ornate patterns for a regal serving experience.", material: "Wood + Decorative Prints", category: "Printed Series Trays", image: productPrinted },
 ];
 
 export const WHATSAPP_NUMBER = "916377853655";
