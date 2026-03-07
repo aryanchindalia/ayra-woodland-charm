@@ -25,7 +25,7 @@ export type Product = {
 export const categories = [
   "All",
   "Kitchen Essentials",
-  "Serving & Trays",
+  "Wooden Trays",
   "Home Decor",
   "Organizers",
   "Utility Products",
@@ -44,12 +44,12 @@ export const products: Product[] = [
   { id: "k6", name: "Blue Pottery Trivet", description: "Circular wooden trivet featuring handcrafted blue pottery tile inlay, protecting surfaces while adding artistic flair.", material: "Wood + Blue Pottery Tile", category: "Kitchen Essentials", image: productTrivet },
 
   // Trays
-  { id: "t1", name: "Exquisite Wooden Tray Set", description: "Natural wooden tray set showcasing rich wood grains, combining timeless beauty with functional serving design.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
-  { id: "t2", name: "Blue Pottery Wooden Tray", description: "Elegant tray combining natural wood with handcrafted blue pottery tiles, creating a beautiful serving piece.", material: "Wood + Blue Pottery", category: "Serving & Trays", image: productTrays },
-  { id: "t3", name: "Dual Tone Wooden Tray", description: "Handcrafted tray made from Sheesham and Pine wood creating striking dual-tone contrast.", material: "Sheesham + Pine Wood", category: "Serving & Trays", image: productTrays },
-  { id: "t4", name: "Circular Wooden Tray", description: "Round serving tray made from mango wood with smooth finish and built-in handles for easy serving.", material: "Mango Wood", category: "Serving & Trays", image: productTrays },
-  { id: "t5", name: "Oval Wooden Tray / Platter", description: "Elegant oval wooden tray designed for serving or decorative display.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
-  { id: "t6", name: "Apple Tray / Platter", description: "Handcrafted apple-shaped wooden tray ideal for snacks, decor, or small item organization.", material: "Natural Wood", category: "Serving & Trays", image: productTrays },
+  { id: "t1", name: "Exquisite Wooden Tray Set", description: "Natural wooden tray set showcasing rich wood grains, combining timeless beauty with functional serving design.", material: "Natural Wood", category: "Wooden Trays", image: productTrays },
+  { id: "t2", name: "Blue Pottery Wooden Tray", description: "Elegant tray combining natural wood with handcrafted blue pottery tiles, creating a beautiful serving piece.", material: "Wood + Blue Pottery", category: "Wooden Trays", image: productTrays },
+  { id: "t3", name: "Dual Tone Wooden Tray", description: "Handcrafted tray made from Sheesham and Pine wood creating striking dual-tone contrast.", material: "Sheesham + Pine Wood", category: "Wooden Trays", image: productTrays },
+  { id: "t4", name: "Circular Wooden Tray", description: "Round serving tray made from mango wood with smooth finish and built-in handles for easy serving.", material: "Mango Wood", category: "Wooden Trays", image: productTrays },
+  { id: "t5", name: "Oval Wooden Tray / Platter", description: "Elegant oval wooden tray designed for serving or decorative display.", material: "Natural Wood", category: "Wooden Trays", image: productTrays },
+  { id: "t6", name: "Apple Tray / Platter", description: "Handcrafted apple-shaped wooden tray ideal for snacks, decor, or small item organization.", material: "Natural Wood", category: "Wooden Trays", image: productTrays },
 
   // Decor
   { id: "d1", name: "Wooden Candle Stand Set", description: "Handcrafted 3-piece carved wooden candle stands that add warmth and sophistication to any space.", material: "Solid Wood", category: "Home Decor", image: productDecor },

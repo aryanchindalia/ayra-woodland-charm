@@ -16,7 +16,7 @@ import { getWhatsAppGeneral } from "@/data/products";
 
 const categoryCards = [
   { name: "Kitchen Essentials", image: productKitchen },
-  { name: "Serving & Trays", image: productTrays },
+  { name: "Wooden Trays", image: productTrays },
   { name: "Home Decor", image: productDecor },
   { name: "Organizers", image: productOrganizers },
   { name: "Utility Products", image: productUtility },
