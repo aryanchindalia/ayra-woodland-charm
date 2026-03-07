@@ -7,6 +7,7 @@ import productBar from "@/assets/product-bar.jpg";
 import productTraditional from "@/assets/product-traditional.jpg";
 import productPrinted from "@/assets/product-printed.jpg";
 import productChaklaBelan from "@/assets/product-chakla-belan.jpg";
+import productChopperRect from "@/assets/product-chopper-rect.jpg";
 
 export type Product = {
   id: string;
@@ -31,7 +32,7 @@ export const categories = [
 
 export const products: Product[] = [
   // Kitchen
-  { id: "k1", name: "Rectangular Wooden Chopper Board", description: "Expertly crafted natural wood chopper board with an ergonomic handle cut, designed to enhance functionality while adding elegance to your kitchen.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
+  { id: "k1", name: "Rectangular Wooden Chopper Board", description: "Expertly crafted natural wood chopper board with an ergonomic handle cut, designed to enhance functionality while adding elegance to your kitchen.", material: "Natural Wood", category: "Kitchen Essentials", image: productChopperRect },
   { id: "k2", name: "Oval Wooden Chopper Board", description: "A stylish oval wooden cutting board combining elegance and practicality, perfect for culinary enthusiasts and home chefs.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
   { id: "k3", name: "Wooden Rolling Pin & Board Set", description: "Premium Sheesham wood chakla belan set with smooth polished surface ensuring effortless rolling and traditional cooking convenience.", material: "Sheesham Wood", category: "Kitchen Essentials", image: productChaklaBelan },
   { id: "k4", name: "Wooden Storage Jars", description: "Elegant wooden storage jars crafted from natural wood, ideal for storing kitchen essentials while adding rustic charm.", material: "Natural Wood", category: "Kitchen Essentials", image: productKitchen },
