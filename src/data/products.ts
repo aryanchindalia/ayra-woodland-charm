@@ -1,6 +1,7 @@
 import productKitchen from "@/assets/product-kitchen.jpg";
 import productTrays from "@/assets/product-trays.jpg";
-import productDecor from "@/assets/product-decor.jpg";
+import productDecorCandleStand from "@/assets/product-decor-candle-stand.png";
+import productDecorIncenseHolder from "@/assets/product-decor-incense-holder.png";
 import productOrganizers from "@/assets/product-organizers.jpg";
 import productOrgDining from "@/assets/product-organizer-dining.png";
 import productOrgTable from "@/assets/product-organizer-table.png";
@@ -65,8 +66,8 @@ export const products: Product[] = [
   { id: "t6", name: "Apple Tray / Platter", description: "Handcrafted apple-shaped wooden tray ideal for snacks, decor, or small item organization.", material: "Natural Wood", category: "Wooden Trays", image: productTrayApple },
 
   // Decor
-  { id: "d1", name: "Wooden Candle Stand Set", description: "Handcrafted 3-piece carved wooden candle stands that add warmth and sophistication to any space.", material: "Solid Wood", category: "Home Decor", image: productDecor },
-  { id: "d2", name: "Wooden Incense & Dhoop Holder", description: "Elegant handcrafted wooden incense holder designed for safe and stylish aromatic experiences.", material: "Natural Wood", category: "Home Decor", image: productDecor },
+  { id: "d1", name: "Wooden Candle Stand Set", description: "Handcrafted 3-piece carved wooden candle stands that add warmth and sophistication to any space.", material: "Solid Wood", category: "Home Decor", image: productDecorCandleStand },
+  { id: "d2", name: "Wooden Incense & Dhoop Holder", description: "Elegant handcrafted wooden incense holder designed for safe and stylish aromatic experiences.", material: "Natural Wood", category: "Home Decor", image: productDecorIncenseHolder },
 
   // Organizers
   { id: "o1", name: "Dining Table Organizer", description: "Handcrafted Sheesham wood dining organizer designed to keep essentials tidy with rustic elegance.", material: "Sheesham Wood", category: "Organizers", image: productOrgDining },
