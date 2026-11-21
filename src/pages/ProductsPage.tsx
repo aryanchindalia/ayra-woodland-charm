@@ -1,16 +1,29 @@
-import { useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { useLocation, useSearchParams } from "react-router-dom";
 import { MessageCircle, ZoomIn, ZoomOut } from "lucide-react";
 import { products, categories, getWhatsAppLink, type Product } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
 import { motion } from "framer-motion";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
+import CraftHero from "@/components/hero/CraftHero";
+
+const scrollToCatalogue = () =>
+  requestAnimationFrame(() =>
+    document.getElementById("catalogue")?.scrollIntoView({ behavior: "smooth", block: "start" }),
+  );
 
 const ProductsPage = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialCategory = searchParams.get("category") || "All";
-  const [activeCategory, setActiveCategory] = useState(initialCategory);
+  const requestedCategory = searchParams.get("category");
+  // Read from the URL so a card click in the hero (or a shared link) updates the filter.
+  const activeCategory = requestedCategory && categories.includes(requestedCategory) ? requestedCategory : "All";
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const location = useLocation();
+
+  // The header's "Catalogue" link lands here as /products#catalogue.
+  useEffect(() => {
+    if (location.hash === "#catalogue") scrollToCatalogue();
+  }, [location.hash, location.key]);
   const [zoomLevel, setZoomLevel] = useState(1);
 
   const allProductsOrdered = [
@@ -44,21 +57,27 @@ const ProductsPage = () => {
   };
 
   const handleCategory = (cat: string) => {
-    setActiveCategory(cat);
     if (cat === "All") {
-      setSearchParams({});
+      setSearchParams({}, { preventScrollReset: true });
     } else {
-      setSearchParams({ category: cat });
+      setSearchParams({ category: cat }, { preventScrollReset: true });
     }
   };
 
+  const pickFromHero = (cat: string) => {
+    handleCategory(cat);
+    scrollToCatalogue();
+  };
+
   return (
-    <div className="pt-20 md:pt-24">
-      <section className="py-16 md:py-24">
+    <div>
+      <CraftHero onPickCategory={pickFromHero} />
+
+      <section id="catalogue" className="py-16 md:py-24 scroll-mt-16 md:scroll-mt-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <p className="font-body text-xs tracking-[0.3em] uppercase text-copper mb-4">Shop</p>
-            <h1 className="font-heading text-4xl md:text-6xl font-bold text-foreground">Our Products</h1>
+            <h2 className="font-heading text-4xl md:text-6xl font-bold text-foreground">Our Products</h2>
           </div>
 
           {/* Filter */}

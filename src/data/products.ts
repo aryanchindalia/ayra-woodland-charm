@@ -136,6 +136,13 @@ export const getWhatsAppLink = (productName: string) => {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 };
 
+export const getWhatsAppQuoteLink = () => {
+  const message = encodeURIComponent(
+    `Hello AYRA™,\nI would like a quote for a corporate order.\n\nProducts:\nQuantity:\nCity:\n\nPlease share price and delivery details.`
+  );
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+};
+
 export const getWhatsAppGeneral = () => {
   return `https://wa.me/${WHATSAPP_NUMBER}`;
 };

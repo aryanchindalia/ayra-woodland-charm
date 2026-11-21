@@ -1,8 +1,10 @@
-import { useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-
+import logo from "@/assets/hero/logo-tight.png";
+import { getWhatsAppQuoteLink } from "@/data/products";
+import "./SiteHeader.css";
 
 const navLinks = [
   { label: "Home", path: "/" },
@@ -12,65 +14,106 @@ const navLinks = [
   { label: "Contact", path: "/contact" },
 ];
 
+/**
+ * Site-wide header: logo, centred links, "Catalogue" and "Get a Quote" pills.
+ * Transparent at the top of a page, solid once scrolled, and a light version over the dark
+ * home studio scene (which reports itself through the "ayra:navtone" event).
+ */
 const Navbar = () => {
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const [scrolled, setScrolled] = useState(false);
+  const [tone, setTone] = useState<"dark" | "light">(() => (location.pathname === "/" ? "dark" : "light"));
+  const quoteLink = getWhatsAppQuoteLink();
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    const onTone = (event: Event) => setTone((event as CustomEvent<"dark" | "light">).detail);
+    window.addEventListener("ayra:navtone", onTone);
+    return () => window.removeEventListener("ayra:navtone", onTone);
+  }, []);
+
+  useEffect(() => setOpen(false), [location.pathname]);
+
+  const overlay = location.pathname === "/" && tone === "dark" && !open;
+  const solid = !overlay && (scrolled || open);
+
+  const handleCatalogue = (event: MouseEvent<HTMLAnchorElement>) => {
+    setOpen(false);
+    if (location.pathname !== "/products") return;
+    event.preventDefault();
+    document.getElementById("catalogue")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
-      <div className="container mx-auto flex items-center justify-between h-16 md:h-20 px-4">
-        <Link to="/">
-          <img src="/images/logo.png" alt="AYRA™ – The Wooden Studio" className="h-20 md:h-20 w-30" />
+    <header className={`site-header${overlay ? " is-overlay" : ""}${solid ? " is-solid" : ""}`}>
+      <div className="site-header-inner">
+        <Link to="/" className="site-logo">
+          <img src={logo} alt="AYRA™ – The Wooden Studio" />
         </Link>
 
-        {/* Desktop */}
-        <div className="hidden md:flex items-center gap-8">
+        <nav className="site-nav" aria-label="Main">
           {navLinks.map((link) => (
             <Link
               key={link.path}
               to={link.path}
-              className={`font-body text-xs tracking-[0.2em] uppercase transition-colors duration-300 hover:text-copper ${
-                location.pathname === link.path ? "text-copper" : "text-foreground"
-              }`}
+              className={isActive(link.path) ? "is-active" : undefined}
+              aria-current={isActive(link.path) ? "page" : undefined}
             >
               {link.label}
             </Link>
           ))}
-        </div>
+        </nav>
 
-        {/* Mobile toggle */}
-        <button className="md:hidden text-foreground" onClick={() => setOpen(!open)}>
-          {open ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        <div className="site-actions">
+          <Link to="/products#catalogue" onClick={handleCatalogue} className="site-pill site-pill--light">
+            Catalogue
+          </Link>
+          <a href={quoteLink} target="_blank" rel="noopener noreferrer" className="site-pill site-pill--dark">
+            Get a Quote
+          </a>
+          <button
+            type="button"
+            className="site-menu-btn"
+            onClick={() => setOpen(!open)}
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+          >
+            {open ? <X size={22} /> : <Menu size={22} />}
+          </button>
+        </div>
       </div>
 
-      {/* Mobile menu */}
       <AnimatePresence>
         {open && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-background border-b border-border overflow-hidden"
+            className="site-mobile-menu"
           >
-            <div className="flex flex-col px-6 py-4 gap-4">
+            <div className="site-mobile-menu-inner">
               {navLinks.map((link) => (
-                <Link
-                  key={link.path}
-                  to={link.path}
-                  onClick={() => setOpen(false)}
-                  className={`font-body text-sm tracking-[0.15em] uppercase ${
-                    location.pathname === link.path ? "text-copper" : "text-foreground"
-                  }`}
-                >
+                <Link key={link.path} to={link.path} className={isActive(link.path) ? "is-active" : undefined}>
                   {link.label}
                 </Link>
               ))}
+              <Link to="/products#catalogue" onClick={handleCatalogue}>
+                Catalogue
+              </Link>
             </div>
           </motion.div>
         )}
       </AnimatePresence>
-    </nav>
+    </header>
   );
 };
 
