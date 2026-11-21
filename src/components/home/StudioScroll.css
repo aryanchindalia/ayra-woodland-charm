@@ -156,7 +156,7 @@
   flex-direction: column;
   align-items: center;
   gap: 14px;
-  font-family: "Public Sans", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   font-weight: 700;
   font-size: 10px;
   letter-spacing: 0.3em;
@@ -195,7 +195,7 @@
   position: absolute;
   inset: 0;
   z-index: 2;
-  font-family: "Public Sans", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
 }
 
 .ss-intro {
@@ -219,11 +219,11 @@
 
 .ss-root .ss-title {
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 700;
-  font-size: calc(66 * var(--u));
-  line-height: calc(64 * var(--u));
-  letter-spacing: 0.01em;
+  font-family: "Inter Tight", "Inter", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: calc(58 * var(--u));
+  line-height: calc(62 * var(--u));
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   color: var(--ss-cream);
   text-shadow: 0 calc(12 * var(--u)) calc(32 * var(--u)) rgba(0, 0, 0, 0.5);
@@ -287,7 +287,7 @@
 
 .ss-root .ss-feature h3 {
   margin: 0;
-  font-family: "Public Sans", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   font-weight: 700;
   font-size: calc(19.6 * var(--u));
   line-height: calc(20 * var(--u));
@@ -384,7 +384,7 @@
   padding-top: 34vh;
   background: linear-gradient(to bottom, rgba(246, 242, 238, 0) 0, var(--ss-page) 34vh);
   color: var(--ink);
-  font-family: "Public Sans", system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
 }
 
 .trust-inner {
@@ -404,10 +404,11 @@
 
 .ss-root .trust-title {
   margin: 0;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-weight: 700;
-  font-size: clamp(34px, 4.4vw, 60px);
-  line-height: 1;
+  font-family: "Inter Tight", "Inter", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   color: var(--ink);
 }
@@ -531,10 +532,11 @@
 
 .ss-root .ss-side-title {
   margin: 16px 0 8px;
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Inter Tight", "Inter", system-ui, sans-serif;
   font-weight: 600;
-  font-size: clamp(28px, 2.5vw, 38px);
-  line-height: 1.05;
+  font-size: clamp(24px, 2.1vw, 32px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   text-wrap: balance;
   color: var(--ss-cream);
   text-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
@@ -594,10 +596,11 @@
 }
 
 .ss-facts dt {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Inter Tight", "Inter", system-ui, sans-serif;
   font-weight: 600;
-  font-size: 38px;
+  font-size: 34px;
   line-height: 1;
+  letter-spacing: -0.02em;
   font-variant-numeric: lining-nums tabular-nums;
   font-feature-settings: "lnum" 1, "tnum" 1;
   color: var(--ss-cream);

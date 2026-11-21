@@ -1,72 +1,145 @@
 import { Link } from "react-router-dom";
-import { Instagram, Mail, MessageCircle } from "lucide-react";
-import { getWhatsAppGeneral } from "@/data/products";
-import TrademarkMark from "@/components/TrademarkMark";
+import { Mail, MessageCircle } from "lucide-react";
+import logo from "@/assets/hero/logo-tight.png";
+import { getWhatsAppGeneral, getWhatsAppQuoteLink } from "@/data/products";
+import lampJute from "@/assets/studio/04-lamp-jute.webp";
+import penStand from "@/assets/studio/02-pen-stand.webp";
+import trayOval from "@/assets/studio/03-tray-oval.webp";
+import candleStands from "@/assets/studio/05-candle-stands.webp";
+import printedTray from "@/assets/studio/08-printed-tray.webp";
+import storageJars from "@/assets/studio/14-storage-jars.webp";
+import "./Footer.css";
+
+const EXPLORE = [
+  { label: "Home", to: "/" },
+  { label: "Products", to: "/products" },
+  { label: "Gallery", to: "/gallery" },
+  { label: "About", to: "/about" },
+  { label: "Contact", to: "/contact" },
+];
+
+const SHOP = ["Table Lamps", "Wooden Trays", "Organizers", "Home Decor", "Kitchen Essentials"];
+
+/** A strip of studio photos, each opening its category in the catalogue. */
+const GALLERY = [
+  { src: lampJute, label: "Table Lamps" },
+  { src: penStand, label: "Organizers" },
+  { src: trayOval, label: "Wooden Trays" },
+  { src: candleStands, label: "Home Decor" },
+  { src: printedTray, label: "Printed Series Trays" },
+  { src: storageJars, label: "Kitchen Essentials" },
+];
+
+const EMAIL = "ayrathewoodenstudio@gmail.com";
 
 const Footer = () => {
+  const year = new Date().getFullYear();
+
   return (
-    <footer className="bg-primary text-primary-foreground">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-          {/* Brand */}
+    <footer className="site-footer">
+      <div className="sf-inner">
+        <section className="sf-cta" aria-label="Get a quote">
           <div>
-            <h3 className="font-heading text-3xl font-bold mb-2">
-              <span className="inline-flex items-start">
-                AYRA
-                <TrademarkMark />
-              </span>
-            </h3>
-            <p className="font-body text-xs tracking-[0.3em] uppercase mb-4 opacity-70">
-              The Wooden Studio
+            <p className="sf-eyebrow">Corporate &amp; bulk orders</p>
+            <h2 className="sf-cta-title">Planning gifts for your team or clients?</h2>
+          </div>
+          <div className="sf-cta-actions">
+            <a href={getWhatsAppQuoteLink()} target="_blank" rel="noopener noreferrer" className="sf-pill sf-pill--solid">
+              <MessageCircle aria-hidden="true" />
+              Get a Quote
+            </a>
+            <Link to="/products#catalogue" className="sf-pill sf-pill--outline">
+              Browse catalogue
+            </Link>
+          </div>
+        </section>
+
+        <ul className="sf-gallery" aria-label="Shop by category">
+          {GALLERY.map((item) => (
+            <li key={item.label}>
+              <Link to={`/products?category=${encodeURIComponent(item.label)}#catalogue`} className="sf-tile">
+                <img src={item.src} alt="" loading="lazy" decoding="async" />
+                <span>
+                  {item.label} <span aria-hidden="true">→</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <div className="sf-grid">
+          <div className="sf-brand">
+            <Link to="/" className="sf-logo" aria-label="AYRA™ – The Wooden Studio, home">
+              <img src={logo} alt="AYRA™ – The Wooden Studio" />
+            </Link>
+            <p>
+              Handcrafted wooden products for offices, homes and corporate gifting, made by skilled artisans in
+              Rajasthan.
             </p>
-            <p className="font-body text-sm opacity-70 leading-relaxed">
-              Handcrafted wooden products designed with elegance, durability, and natural beauty.
-            </p>
+            <div className="sf-social">
+              <a href={getWhatsAppGeneral()} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+                <MessageCircle />
+              </a>
+              <a href={`mailto:${EMAIL}`} aria-label="Send an email">
+                <Mail />
+              </a>
+            </div>
           </div>
 
-          {/* Navigation */}
-          <div>
-            <h4 className="font-heading text-xl mb-4">Navigation</h4>
-            <div className="flex flex-col gap-2">
-              {["Home", "Products", "Gallery", "About", "Contact"].map((item) => (
-                <Link
-                  key={item}
-                  to={item === "Home" ? "/" : `/${item.toLowerCase()}`}
-                  className="font-body text-sm opacity-70 hover:opacity-100 transition-opacity"
-                >
-                  {item}
-                </Link>
+          <nav className="sf-col" aria-label="Explore">
+            <h3 className="sf-heading">Explore</h3>
+            <ul>
+              {EXPLORE.map((item) => (
+                <li key={item.to}>
+                  <Link to={item.to}>{item.label}</Link>
+                </li>
               ))}
-            </div>
-          </div>
+            </ul>
+          </nav>
 
-          {/* Social */}
-          <div>
-            <h4 className="font-heading text-xl mb-4">Connect</h4>
-            <div className="flex gap-4">
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="opacity-70 hover:opacity-100 transition-opacity">
-                <Instagram size={20} />
-              </a>
-              <a href={getWhatsAppGeneral()} target="_blank" rel="noopener noreferrer" className="opacity-70 hover:opacity-100 transition-opacity">
-                <MessageCircle size={20} />
-              </a>
-              <a href="mailto:ayrathewoodenstudio@gmail.com" className="opacity-70 hover:opacity-100 transition-opacity">
-                <Mail size={20} />
-              </a>
-            </div>
-            <p className="font-body text-sm opacity-70 mt-4">ayrathewoodenstudio@gmail.com</p>
+          <nav className="sf-col" aria-label="Shop by category">
+            <h3 className="sf-heading">Shop</h3>
+            <ul>
+              {SHOP.map((category) => (
+                <li key={category}>
+                  <Link to={`/products?category=${encodeURIComponent(category)}#catalogue`}>{category}</Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="sf-col sf-contact">
+            <h3 className="sf-heading">Contact</h3>
+            <dl>
+              <div>
+                <dt>WhatsApp</dt>
+                <dd>
+                  <a href={getWhatsAppGeneral()} target="_blank" rel="noopener noreferrer">
+                    +91 63778 53655
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+                </dd>
+              </div>
+              <div>
+                <dt>Head office</dt>
+                <dd>Ganpati Plaza, near Ghantaghar, Sardarshahr 331403, Rajasthan</dd>
+              </div>
+              <div>
+                <dt>Branch office</dt>
+                <dd>Okay Plus Spaces, Malviya Nagar, Jaipur 302017, Rajasthan</dd>
+              </div>
+            </dl>
           </div>
         </div>
 
-        <div className="border-t border-primary-foreground/20 mt-12 pt-8 text-center">
-          <p className="font-body text-xs opacity-50">
-            © {new Date().getFullYear()}{" "}
-            <span className="inline-flex items-start">
-              AYRA – The Wooden Studio
-              <TrademarkMark />
-            </span>
-            . All rights reserved.
-          </p>
+        <div className="sf-bottom">
+          <p>© {year} AYRA™ – The Wooden Studio. All rights reserved.</p>
+          <p>Handcrafted in Rajasthan · Delivered across India</p>
         </div>
       </div>
     </footer>

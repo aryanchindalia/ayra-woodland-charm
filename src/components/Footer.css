@@ -1,0 +1,323 @@
+/* Site footer: deep walnut, cream type, brass accents. */
+.site-footer {
+  --sf-cream: #f7f5ef;
+  --sf-muted: rgba(247, 245, 239, 0.66);
+  --sf-faint: rgba(247, 245, 239, 0.45);
+  --sf-rule: rgba(247, 245, 239, 0.12);
+  --sf-brass: #e6c294;
+  /* The warm dark brown of the home studio scene (#291e15, shading #34241a -> #211710). */
+  background: radial-gradient(120% 140% at 50% 0%, #34241a 0%, #291e15 45%, #211710 100%);
+  color: var(--sf-cream);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.sf-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 36px;
+}
+
+/* Call to action */
+.sf-cta {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 0 60px;
+  border-bottom: 1px solid var(--sf-rule);
+}
+
+.sf-eyebrow {
+  margin: 0 0 16px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--sf-brass);
+}
+
+.site-footer .sf-cta-title {
+  max-width: 15ch;
+  margin: 0;
+  font-family: "Inter Tight", "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(30px, 3.6vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--sf-cream);
+}
+
+.sf-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sf-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background-color 0.25s ease,
+    box-shadow 0.25s ease,
+    color 0.25s ease;
+}
+
+.sf-pill svg {
+  width: 17px;
+  height: 17px;
+}
+
+.sf-pill--solid {
+  background: var(--sf-cream);
+  color: #3b2718;
+}
+
+.sf-pill--solid:hover {
+  background: #fff;
+}
+
+.sf-pill--outline {
+  color: var(--sf-cream);
+  box-shadow: inset 0 0 0 1px rgba(247, 245, 239, 0.3);
+}
+
+.sf-pill--outline:hover {
+  box-shadow: inset 0 0 0 1px rgba(247, 245, 239, 0.65);
+}
+
+/* Photo strip */
+.sf-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 40px 0;
+  list-style: none;
+  border-bottom: 1px solid var(--sf-rule);
+}
+
+.sf-tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #1f1712;
+}
+
+.sf-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.sf-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(15, 10, 7, 0.78), rgba(15, 10, 7, 0) 55%);
+  transition: opacity 0.3s ease;
+}
+
+.sf-tile > span {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 12px;
+  z-index: 1;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sf-cream);
+}
+
+.sf-tile:hover img {
+  transform: scale(1.06);
+}
+
+/* Columns */
+.sf-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr 1.5fr;
+  gap: 48px;
+  padding: 60px 0 64px;
+}
+
+.sf-logo {
+  display: inline-block;
+}
+
+.sf-logo img {
+  display: block;
+  height: 52px;
+  width: auto;
+}
+
+.sf-brand p {
+  max-width: 34ch;
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--sf-muted);
+}
+
+.sf-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.sf-social a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--sf-cream);
+  box-shadow: inset 0 0 0 1px rgba(247, 245, 239, 0.22);
+  transition:
+    box-shadow 0.25s ease,
+    color 0.25s ease;
+}
+
+.sf-social a:hover {
+  color: var(--sf-brass);
+  box-shadow: inset 0 0 0 1px rgba(230, 194, 148, 0.6);
+}
+
+.sf-social svg {
+  width: 18px;
+  height: 18px;
+}
+
+.site-footer .sf-heading {
+  margin: 0 0 20px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--sf-brass);
+}
+
+.sf-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sf-col a {
+  font-size: 15px;
+  color: rgba(247, 245, 239, 0.8);
+  transition: color 0.2s ease;
+}
+
+.sf-col a:hover {
+  color: var(--sf-cream);
+}
+
+.sf-contact dl {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.sf-contact dt {
+  margin-bottom: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sf-faint);
+}
+
+.sf-contact dd {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: rgba(247, 245, 239, 0.8);
+}
+
+.sf-contact dd a {
+  font-size: inherit;
+  word-break: break-word;
+}
+
+/* Bottom bar */
+.sf-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 22px 200px 30px 0;
+  border-top: 1px solid var(--sf-rule);
+}
+
+.sf-bottom p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--sf-faint);
+}
+
+@media (max-width: 1000px) {
+  .sf-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .sf-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 32px;
+  }
+
+  .sf-brand,
+  .sf-contact {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .sf-inner {
+    padding: 0 22px;
+  }
+
+  .sf-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 56px 0 44px;
+  }
+
+  .sf-pill {
+    height: 46px;
+  }
+
+  .sf-grid {
+    padding: 44px 0 48px;
+  }
+
+  .sf-gallery {
+    gap: 8px;
+    padding: 28px 0;
+  }
+
+  .sf-tile > span {
+    left: 10px;
+    bottom: 8px;
+    font-size: 12px;
+  }
+
+  .sf-bottom {
+    flex-direction: column;
+    padding: 22px 0 96px; /* room for the floating WhatsApp button */
+  }
+}
