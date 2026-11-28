@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, MessageCircle } from "lucide-react";
+import { Instagram, Mail, MessageCircle } from "lucide-react";
 import logo from "@/assets/hero/logo-tight.png";
 import { getWhatsAppGeneral, getWhatsAppQuoteLink } from "@/data/products";
 import lampJute from "@/assets/studio/04-lamp-jute.webp";
@@ -31,6 +31,7 @@ const GALLERY = [
 ];
 
 const EMAIL = "ayrathewoodenstudio@gmail.com";
+const INSTAGRAM = "https://www.instagram.com/ayra_thewoodenstudio/";
 
 const Footer = () => {
   const year = new Date().getFullYear();
@@ -77,6 +78,9 @@ const Footer = () => {
               Rajasthan.
             </p>
             <div className="sf-social">
+              <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="AYRA on Instagram">
+                <Instagram />
+              </a>
               <a href={getWhatsAppGeneral()} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
                 <MessageCircle />
               </a>
