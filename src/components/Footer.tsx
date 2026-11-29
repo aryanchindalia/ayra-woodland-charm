@@ -8,6 +8,7 @@ import trayOval from "@/assets/studio/03-tray-oval.webp";
 import candleStands from "@/assets/studio/05-candle-stands.webp";
 import printedTray from "@/assets/studio/08-printed-tray.webp";
 import storageJars from "@/assets/studio/14-storage-jars.webp";
+import { ONLINE_PAYMENTS } from "@/shop/config";
 import "./Footer.css";
 
 const EXPLORE = [
@@ -16,6 +17,15 @@ const EXPLORE = [
   { label: "Gallery", to: "/gallery" },
   { label: "About", to: "/about" },
   { label: "Contact", to: "/contact" },
+];
+
+const HELP = [
+  // Orders come on WhatsApp until online payments are on, so tracking is only listed after that.
+  ...(ONLINE_PAYMENTS ? [{ label: "Track your order", to: "/track" }] : []),
+  { label: "Shipping", to: "/policies/shipping" },
+  { label: "Returns & refunds", to: "/policies/refund" },
+  { label: "Terms", to: "/policies/terms" },
+  { label: "Privacy", to: "/policies/privacy" },
 ];
 
 const SHOP = ["Table Lamps", "Wooden Trays", "Organizers", "Home Decor", "Kitchen Essentials"];
@@ -107,6 +117,17 @@ const Footer = () => {
               {SHOP.map((category) => (
                 <li key={category}>
                   <Link to={`/products?category=${encodeURIComponent(category)}#catalogue`}>{category}</Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <nav className="sf-col" aria-label="Help">
+            <h3 className="sf-heading">Help</h3>
+            <ul>
+              {HELP.map((item) => (
+                <li key={item.to}>
+                  <Link to={item.to}>{item.label}</Link>
                 </li>
               ))}
             </ul>

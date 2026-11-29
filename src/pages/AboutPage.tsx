@@ -7,7 +7,7 @@ import TrademarkMark from "@/components/TrademarkMark";
 const values = [
   { icon: Hammer, title: "Handcrafted", text: "Each product is made by skilled artisans with meticulous attention to detail." },
   { icon: Leaf, title: "Sustainable", text: "We responsibly source wood ensuring sustainability with traditional craftsmanship." },
-  { icon: TreePine, title: "Natural Wood", text: "Premium Sheesham, Pine, and Mango wood selected for beauty and durability." },
+  { icon: TreePine, title: "Natural Wood", text: "Premium natural wood selected for its beauty and durability." },
   { icon: Gem, title: "Elegant Design", text: "Functional and elegant designs that blend tradition with modern aesthetics." },
 ];
 

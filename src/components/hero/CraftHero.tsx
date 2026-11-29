@@ -20,17 +20,17 @@ import "./CraftHero.css";
 
 const ITEMS: CarouselItem[] = [
   { src: lampJute, alt: "The Jute Junction – wooden table lamp", category: "Table Lamps" },
-  { src: penStand, alt: "Slatted Sheesham wood pen stand", category: "Organizers" },
+  { src: penStand, alt: "Slatted wooden pen stand", category: "Organizers" },
   { src: trayOval, alt: "Oval wooden tray / platter", category: "Wooden Trays" },
   { src: candleStands, alt: "Carved wooden candle stand set", category: "Home Decor" },
-  { src: deskOrganizer, alt: "Sheesham wood office organizer with slots", category: "Organizers", focus: "45% 50%" },
+  { src: deskOrganizer, alt: "Wooden office organizer with slots", category: "Organizers", focus: "45% 50%" },
   { src: lampAzure, alt: "The Azure Prism – wooden table lamp", category: "Table Lamps" },
   { src: printedTray, alt: "White multicolor printed wooden tray", category: "Printed Series Trays" },
   { src: cupStand, alt: "Wooden cup plate stand", category: "Organizers" },
   { src: incenseHolder, alt: "Wooden incense & dhoop holder", category: "Home Decor", focus: "35% 50%" },
   { src: lampWoven, alt: "The Woven Weaver – cane and wood table lamp", category: "Table Lamps" },
-  { src: trayElegant, alt: "Elegant round Sheesham wood tray", category: "Wooden Trays" },
-  { src: tissueBox, alt: "Sheesham wood tissue paper box", category: "Utility Products", focus: "60% 50%" },
+  { src: trayElegant, alt: "Elegant round wooden tray", category: "Wooden Trays" },
+  { src: tissueBox, alt: "Wooden tissue paper box", category: "Utility Products", focus: "60% 50%" },
   { src: lampJaali, alt: "The Jaali Jewel – wooden table lamp", category: "Table Lamps" },
   { src: storageJars, alt: "Wooden storage jars", category: "Kitchen Essentials" },
 ];
@@ -66,11 +66,6 @@ const CraftHero = ({ onPickCategory }: CraftHeroProps) => {
       { opacity: 1, transform: "translateY(0)", filter: "blur(0px)" },
     ];
 
-    run('[data-enter="badge"]', [
-      { opacity: 0, transform: "scale(.6)" },
-      { opacity: 1, transform: "scale(1.06)", offset: 0.7 },
-      { opacity: 1, transform: "scale(1)" },
-    ], { duration: 650, delay: 280 });
     run('[data-enter="line"]', rise(44, 16), { duration: 950, delay: 420, stagger: 160 });
     run('[data-enter="sub"]', rise(24, 8), { duration: 850, delay: 800 });
     run('[data-enter="row"]', [{ opacity: 0, transform: "translateY(90px)" }, { opacity: 1, transform: "translateY(0)" }], { duration: 1200, delay: 950 });
@@ -84,10 +79,6 @@ const CraftHero = ({ onPickCategory }: CraftHeroProps) => {
   return (
     <section ref={heroRef} className="ch-hero" aria-label="AYRA – The Wooden Studio">
       <div className="ch-frame">
-        <p className="ch-badge" data-enter="badge">
-          <span className="ch-badge-dot" aria-hidden="true" />
-          Handcrafted in Rajasthan · Corporate gifting
-        </p>
 
         <h1 className="ch-title">
           <span className="ch-line ch-line--1" data-enter="line">Handcrafted Wooden Gifts</span>
@@ -95,8 +86,8 @@ const CraftHero = ({ onPickCategory }: CraftHeroProps) => {
         </h1>
 
         <p className="ch-sub" data-enter="sub">
-          <span>Desk organizers, trays, lamps and decor in Sheesham,</span>{" "}
-          <span>Mango and Pine wood, made by our artisans in Rajasthan.</span>{" "}
+          <span>Desk organizers, trays, lamps and wooden decor,</span>{" "}
+          <span>handcrafted by our artisans in Rajasthan.</span>{" "}
           <span>Ask for a quote with delivery anywhere in India.</span>
         </p>
 

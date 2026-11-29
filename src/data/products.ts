@@ -70,7 +70,7 @@ export const products: Product[] = [
   // Kitchen
   { id: "k1", name: "Rectangular Wooden Chopper Board", description: "Expertly crafted natural wood chopper board with an ergonomic handle cut, designed to enhance functionality while adding elegance to your kitchen.", material: "Natural Wood", category: "Kitchen Essentials", image: productChopperRect },
   { id: "k2", name: "Oval Wooden Chopper Board", description: "A stylish oval wooden cutting board combining elegance and practicality, perfect for culinary enthusiasts and home chefs.", material: "Natural Wood", category: "Kitchen Essentials", image: productOvalChopper },
-  { id: "k3", name: "Wooden Rolling Pin & Board Set", description: "Premium Sheesham wood chakla belan set with smooth polished surface ensuring effortless rolling and traditional cooking convenience.", material: "Sheesham Wood", category: "Kitchen Essentials", image: productChaklaBelan },
+  { id: "k3", name: "Wooden Rolling Pin & Board Set", description: "Premium wooden chakla belan set with smooth polished surface ensuring effortless rolling and traditional cooking convenience.", material: "Natural Wood", category: "Kitchen Essentials", image: productChaklaBelan },
   { id: "k4", name: "Wooden Storage Jars", description: "Elegant wooden storage jars crafted from natural wood, ideal for storing kitchen essentials while adding rustic charm.", material: "Natural Wood", category: "Kitchen Essentials", image: productStorageJars },
   { id: "k5", name: "Wooden Cups & Tray Set", description: "Beautiful wooden tray and cup set crafted from sustainable wood, blending rustic aesthetics with modern elegance.", material: "Natural Wood", category: "Kitchen Essentials", image: productCupsTray },
   { id: "k6", name: "Blue Pottery Trivet", description: "Circular wooden trivet featuring handcrafted blue pottery tile inlay, protecting surfaces while adding artistic flair.", material: "Wood + Blue Pottery Tile", category: "Kitchen Essentials", image: productTrivet },
@@ -78,8 +78,8 @@ export const products: Product[] = [
   // Trays
   { id: "t1", name: "Exquisite Wooden Tray Set", description: "Natural wooden tray set showcasing rich wood grains, combining timeless beauty with functional serving design.", material: "Natural Wood", category: "Wooden Trays", image: productTrayExquisite },
   { id: "t2", name: "Blue Pottery Wooden Tray", description: "Elegant tray combining natural wood with handcrafted blue pottery tiles, creating a beautiful serving piece.", material: "Wood + Blue Pottery", category: "Wooden Trays", image: productTrayBluePottery },
-  { id: "t3", name: "Classic Wooden Tray", description: "Handcrafted tray made from Sheesham creating striking dual-tone contrast.", material: "Sheesham", category: "Wooden Trays", image: productTrayDualTone },
-  { id: "t4", name: "Elegant Wooden Tray", description: "Round serving tray made from sheesham wood with smooth finish and built-in handles for easy serving.", material: "Sheesham Wood", category: "Wooden Trays", image: productTrayElegant },
+  { id: "t3", name: "Classic Wooden Tray", description: "Handcrafted wooden tray with a striking dual-tone contrast.", material: "Natural Wood", category: "Wooden Trays", image: productTrayDualTone },
+  { id: "t4", name: "Elegant Wooden Tray", description: "Round wooden serving tray with a smooth finish and built-in handles for easy serving.", material: "Natural Wood", category: "Wooden Trays", image: productTrayElegant },
   { id: "t5", name: "Oval Wooden Tray / Platter", description: "Elegant oval wooden tray designed for serving or decorative display.", material: "Natural Wood", category: "Wooden Trays", image: productTrayOval },
   { id: "t6", name: "Apple Tray / Platter", description: "Handcrafted apple-shaped wooden tray ideal for snacks, decor, or small item organization.", material: "Natural Wood", category: "Wooden Trays", image: productTrayApple },
 
@@ -88,17 +88,17 @@ export const products: Product[] = [
   { id: "d2", name: "Wooden Incense & Dhoop Holder", description: "Elegant handcrafted wooden incense holder designed for safe and stylish aromatic experiences.", material: "Natural Wood", category: "Home Decor", image: productDecorIncenseHolder },
 
   // Organizers
-  { id: "o1", name: "Dining Table Organizer", description: "Handcrafted Sheesham wood dining organizer designed to keep essentials tidy with rustic elegance.", material: "Sheesham Wood", category: "Organizers", image: productOrgDining },
+  { id: "o1", name: "Dining Table Organizer", description: "Handcrafted wooden dining organizer designed to keep essentials tidy with rustic elegance.", material: "Natural Wood", category: "Organizers", image: productOrgDining },
   { id: "o2", name: "Wooden Table Organizer", description: "Versatile wooden organizer designed to declutter essentials while adding natural warmth.", material: "Natural Wood", category: "Organizers", image: productOrgTable },
-  { id: "o3", name: "Office Organizer with Drawer", description: "Desk organizer featuring compartments for stationery and a sliding drawer for improved organization.", material: "Sheesham Wood", category: "Organizers", image: productOrgOfficeDrawer },
-  { id: "o4", name: "Office Organizer with Slots", description: "Compact organizer designed with ventilated slots for holding remote controls, phones, and stationery.", material: "Sheesham Wood", category: "Organizers", image: productOrgOfficeSlots },
+  { id: "o3", name: "Office Organizer with Drawer", description: "Desk organizer featuring compartments for stationery and a sliding drawer for improved organization.", material: "Natural Wood", category: "Organizers", image: productOrgOfficeDrawer },
+  { id: "o4", name: "Office Organizer with Slots", description: "Compact organizer designed with ventilated slots for holding remote controls, phones, and stationery.", material: "Natural Wood", category: "Organizers", image: productOrgOfficeSlots },
   { id: "o5", name: "Cup Plate Stand", description: "Wooden stand with angled slots for organizing cups and plates elegantly.", material: "Natural Wood", category: "Organizers", image: productOrgCupStand },
-  { id: "o6", name: "Wooden Pen Stand", description: "Modern slatted wooden pen stand combining traditional craftsmanship with contemporary design.", material: "Sheesham Wood", category: "Organizers", image: productOrgPenStand },
+  { id: "o6", name: "Wooden Pen Stand", description: "Modern slatted wooden pen stand combining traditional craftsmanship with contemporary design.", material: "Natural Wood", category: "Organizers", image: productOrgPenStand },
   { id: "o7", name: "Minimal Wooden Pen Stand", description: "Minimal pen stand with elegant cut-out slots designed for stylish desk organization.", material: "Natural Wood", category: "Organizers", image: productOrgPenMinimal },
 
   // Utility
-  { id: "u1", name: "Wooden Tissue Paper Box", description: "Sleek handcrafted wooden tissue box that enhances interior decor with natural elegance.", material: "Sheesham Wood", category: "Utility Products", image: productUtilTissueBox },
-  { id: "u2", name: "Wooden Tissue Paper Stand", description: "Elegant tissue holder inspired by vintage post barrier designs, perfect for desks or entryways.", material: "Sheesham Wood", category: "Utility Products", image: productUtilTissueStand },
+  { id: "u1", name: "Wooden Tissue Paper Box", description: "Sleek handcrafted wooden tissue box that enhances interior decor with natural elegance.", material: "Natural Wood", category: "Utility Products", image: productUtilTissueBox },
+  { id: "u2", name: "Wooden Tissue Paper Stand", description: "Elegant tissue holder inspired by vintage post barrier designs, perfect for desks or entryways.", material: "Natural Wood", category: "Utility Products", image: productUtilTissueStand },
   { id: "u3", name: "Round Lid Storage Box", description: "Elegant wooden container featuring checkered wood pattern and a round lid with metal knob.", material: "Mixed Wood", category: "Utility Products", image: productUtilStorageBox },
 
   // Bar
@@ -123,7 +123,7 @@ export const products: Product[] = [
   { id: "l5", name: "The Jaali Jewel", description: "An intricate decorative masterpiece that uses traditional floral fretwork to transform light into a mesmerizing pattern of shadows.", material: "Wood + Jaali Panel", category: "Table Lamps", image: productTableLampL5 },
   { id: "l6", name: "The Glow Weave", description: "Artisanal hand-woven rattan meets a circular solid wood base to create a cozy, modern ambiance for any room.", material: "Wood + Hand-Woven Rattan", category: "Table Lamps", image: productTableLampL6 },
   { id: "l7", name: "The Azure Prism", description: "A bold contemporary accent featuring a vibrant blue geometric cutout that projects sharp, modern shadows across your space.", material: "Wood + Geometric Accent Panel", category: "Table Lamps", image: productTableLampL7 },
-  { id: "l8", name: "The Timber Tesla", description: "A gravity-defying industrial statement piece that pairs a suspended Edison bulb with a bold, architectural wooden frame.", material: "Wood + Edison Bulb", category: "Table Lamps", image: productTableLampL8 },
+  { id: "l8", name: "The Timber Tesla", description: "A minimalist dark-wood lantern whose frosted panels spread a soft, even glow across your bedside or desk.", material: "Wood + Frosted Panels", category: "Table Lamps", image: productTableLampL8 },
   { id: "l9", name: "The Rattan Radiance", description: "A cozy bedside companion featuring a cylindrical hand-woven rattan shade supported by a sturdy, cross-base wooden frame.", material: "Wood + Hand-Woven Rattan", category: "Table Lamps", image: productTableLampL9 },
 ];
 

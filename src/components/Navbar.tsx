@@ -1,9 +1,10 @@
 import { useEffect, useState, type MouseEvent } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, ShoppingBag, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logo from "@/assets/hero/logo-tight.png";
 import { getWhatsAppQuoteLink } from "@/data/products";
+import { useCart } from "@/shop/cart";
 import "./SiteHeader.css";
 
 const navLinks = [
@@ -25,6 +26,7 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [tone, setTone] = useState<"dark" | "light">(() => (location.pathname === "/" ? "dark" : "light"));
   const quoteLink = getWhatsAppQuoteLink();
+  const cart = useCart();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -80,6 +82,15 @@ const Navbar = () => {
           <a href={quoteLink} target="_blank" rel="noopener noreferrer" className="site-pill site-pill--dark">
             Get a Quote
           </a>
+          <button
+            type="button"
+            className="site-cart"
+            onClick={() => cart.setOpen(true)}
+            aria-label={`Open cart, ${cart.count} item${cart.count === 1 ? "" : "s"}`}
+          >
+            <ShoppingBag size={20} />
+            {cart.count > 0 && <span className="site-cart-count">{cart.count > 99 ? "99+" : cart.count}</span>}
+          </button>
           <button
             type="button"
             className="site-menu-btn"

@@ -436,7 +436,7 @@ const StudioScroll = () => {
               hand finished
             </h3>
             <p>
-              Sheesham, Mango and Pine wood,
+              Natural wood, chosen for its grain,
               <br /> responsibly sourced and finished by
               <br /> skilled artisans in Rajasthan.
             </p>
